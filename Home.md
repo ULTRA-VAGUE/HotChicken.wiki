@@ -1,7 +1,7 @@
 ### How do I use the Script?
 If you´ve never even used python before, no worries. It is quite simple.
 
-0. Install Cold Turkey and make sure it is completely closed.
+0. Install Cold Turkey and make sure it is completely closed. **Check your hidden icons on the Task bar.**
 1. Open _HotChicken.py_ with your text editor
 2. check the line where it says **"DB_PATH"** Verify that the location of the _data-app.db_ File is correct.
 3. run **cmd** as an administrator
