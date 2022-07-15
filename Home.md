@@ -1,4 +1,4 @@
-## How do I use the Script?
+### How do I use the Script?
 If you´ve never even used python before, no worries. It is quite simple.
 
 0. Install Cold Turkey
